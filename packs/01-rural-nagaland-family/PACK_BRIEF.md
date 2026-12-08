@@ -28,3 +28,13 @@ A 3D Pixar-style silent comedy series following a financially strapped rural Nag
 
 ## Episodes Completed
 * *(None yet — next up: Episode 001)*
+## Wardrobe & Cultural Props (Standalone PNGs)
+* **Dad's Ao Naga Shawl (`assets/attire-dad-ao-shawl.png`):** Traditional Ao Naga woven shawl (red/black bands, central white motif band) for political/VIP moments.
+* **Dad's Konyak Naga Shawl (`assets/attire-dad-konyak-shawl.png`):** Traditional Konyak Naga woven shawl for village/Angh's House episodes.
+* **Dad's Waistcoat (`assets/attire-dad-waistcoat.png`):** Traditional Ao Naga woven waistcoat with vertical white motif bands.
+* **Mom's Everyday Wrapper (`assets/attire-mom-wrapper.png`):** Modest black cotton wrap-around skirt worn mekhala-style for daily work.
+* **Mom's Dream Mekhala (`assets/attire-mom-dream-mekhala.png`):** Cream handwoven mekhala & shawl set (with dusty-pink top)—what Mom dreams of affording once her baking takes off.
+* **Elder Sister's Traditional Dress (`assets/attire-girl-dress.png`):** Black-and-purple wrap skirt, black top, striped red/black Naga shawl, and red traditional headband for festival/influencer reels.
+* **Toddler's Waistcoat (`assets/attire-boy-waistcoat.png`):** Little boy's black traditional Naga waistcoat with red side stripes, crossed spears, and circular motifs.
+* **Naga Dao (`assets/prop-naga-dao.png`):** Traditional hand-forged Naga dao with rope-wrapped bamboo handle. *(Used by Mom & Dad for chopping pig feed/kitchen work; never near Toddler.)*
+* **Naga Spear (`assets/prop-naga-spear.png`):** Traditional Naga ceremonial spear with red goat-hair tufts. *(Used for Set E / Dad's political daydreams.)*
